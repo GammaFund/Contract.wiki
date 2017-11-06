@@ -1,6 +1,6 @@
 # Introduction
 
-The GammaFund(deployed at 0x9Fa8fA61A10Ff892E4EBCeB7f4e0FC684C2ce0a9) is a 4-year project with the initiative of bringing Man + Machine together for a better management model of the fund. With the business logic defined with the smart contract, we are able to operate the fund with a transparent and manageable way.
+The GammaFund(deployed at <to-be-updated>) is a 4-year project with the initiative of bringing Man + Machine together for a better management model of the fund. With the business logic defined with the smart contract, we are able to operate the fund with a transparent and manageable way.
 
 The graph below gives an overview of GammaFund's lifecycle, illustrating the actions of different stakeholders in the Man + Machine way (off or on Blockchain).
 
